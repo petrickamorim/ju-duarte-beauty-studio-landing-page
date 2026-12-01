@@ -70,7 +70,7 @@ const FOTOS: readonly FotoGaleria[] = [
   {
     src: '/imagens/galeria/unhas/unha03.jpeg',
     categoria: 'Unhas',
-    alt: 'Alongamento em gel natural e resistente',
+    alt: 'Unhas em gel naturais e resistentes',
     largura: 400,
     altura: 400,
   },
@@ -86,7 +86,7 @@ const FOTOS: readonly FotoGaleria[] = [
   {
     src: '/imagens/galeria/maquiagem/maquiagem06.jpeg',
     categoria: 'Maquiagem',
-    alt: 'Maquiagem social com olhos esfumados e pele natural iluminada',
+    alt: 'Maquiagem com olhos esfumados e pele natural iluminada',
     largura: 400,
     altura: 523,
   },
@@ -100,14 +100,14 @@ const FOTOS: readonly FotoGaleria[] = [
   {
     src: '/imagens/galeria/maquiagem/maquiagem01.jpeg',
     categoria: 'Maquiagem',
-    alt: 'Maquiagem social elegante para evento',
+    alt: 'Maquiagem elegante para evento',
     largura: 400,
     altura: 520,
   },
   {
     src: '/imagens/galeria/maquiagem/maquiagem02.jpeg',
     categoria: 'Maquiagem',
-    alt: 'Make glamourosa com acabamento impecável',
+    alt: 'Maquiagem com acabamento impecável',
     largura: 400,
     altura: 460,
   },

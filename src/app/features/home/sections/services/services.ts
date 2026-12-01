@@ -35,7 +35,6 @@ export class ServicesComponent {
         'Preparação de pele personalizada',
         'Acabamento profissional e duradouro',
         'Produção pensada para fotos e eventos',
-        'Opções social, glam e noiva',
       ],
     },
     {
@@ -55,9 +54,8 @@ export class ServicesComponent {
       icon: 'unhas',
       description: 'Procedimentos com acabamento delicado, moderno e resistente.',
       highlights: [
-        'Alongamento em gel',
+        'Blindagem/banho de gel',
         'Alongamento molde F1',
-        'Blindagem',
         'Esmaltação em gel',
         'Manutenção',
       ],

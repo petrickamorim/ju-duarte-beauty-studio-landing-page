@@ -28,18 +28,6 @@ export const SERVICOS_DETALHE: readonly ServicoDetalhe[] = [
       'Maquiagem profissional com técnicas modernas e produtos de alta qualidade, pensada para durar e fotografar bem. Cada atendimento é personalizado de acordo com o seu tom de pele, estilo e evento.',
     itens: [
       {
-        titulo: 'Maquiagem Social',
-        descricao: 'Ideal para eventos, formaturas, aniversários e ocasiões especiais.',
-      },
-      {
-        titulo: 'Maquiagem Glam',
-        descricao: 'Visual mais elaborado com contorno, iluminação e delineado impactante.',
-      },
-      {
-        titulo: 'Maquiagem Noiva',
-        descricao: 'Produção cuidadosa, duradoura e pensada para o altar e as fotos.',
-      },
-      {
         titulo: 'Preparação de Pele',
         descricao: 'Preparação personalizada para um acabamento impecável e duradouro.',
       },
@@ -131,16 +119,12 @@ export const SERVICOS_DETALHE: readonly ServicoDetalhe[] = [
       'Procedimentos de unhas com técnicas modernas em gel, proporcionando durabilidade, beleza e acabamento impecável. Atendimento personalizado para cada formato, comprimento e estilo.',
     itens: [
       {
-        titulo: 'Alongamento em Gel',
-        descricao: 'Unhas alongadas com gel de alta qualidade, resistentes e naturais.',
+        titulo: 'Blindagem/Banho de Gel',
+        descricao: 'Proteção e fortalecimento da unha natural com camada de gel.',
       },
       {
         titulo: 'Alongamento Molde F1',
         descricao: 'Técnica com molde para formato preciso e resultado impecável.',
-      },
-      {
-        titulo: 'Blindagem',
-        descricao: 'Proteção e fortalecimento da unha natural com camada de gel.',
       },
       {
         titulo: 'Esmaltação em Gel',

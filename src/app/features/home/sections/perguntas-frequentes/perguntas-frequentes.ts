@@ -16,7 +16,7 @@ const PERGUNTAS: readonly Pergunta[] = [
   {
     pergunta: 'Quanto dura o procedimento?',
     resposta:
-      'Depende do serviço: maquiagem social leva de 1h a 1h30, penteado de 40min a 1h, pacote noiva (make + penteado) de 2h a 2h30 e unhas em gel de 1h a 2h. No agendamento, informo o tempo exato para o seu procedimento.',
+      'Depende do serviço: maquiagem leva de 1h a 1h30, penteado de 40min a 1h, pacote noiva (make + penteado) de 2h a 2h30 e unhas em gel de 1h a 2h. No agendamento, informo o tempo exato para o seu procedimento.',
   },
   {
     pergunta: 'Tem manutenção de unhas?',
