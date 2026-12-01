@@ -1,7 +1,7 @@
 import { Component, HostListener, inject, signal } from '@angular/core';
 import { ViewportScroller } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { WHATSAPP_URL } from '../../core/constants/contact.constants';
+import { WHATSAPP_URL_AGENDAR } from '../../core/constants/contact.constants';
 import { RolarParaDirective } from '../../shared/directives/rolar-para';
 
 interface LinkSecao {
@@ -22,7 +22,7 @@ const ALTURA_HEADER = 72;
 export class HeaderComponent {
   private readonly scroller = inject(ViewportScroller);
 
-  readonly whatsappUrl = WHATSAPP_URL;
+  readonly whatsappUrl = WHATSAPP_URL_AGENDAR;
   readonly menuAberto = signal(false);
 
   readonly links: readonly LinkSecao[] = [

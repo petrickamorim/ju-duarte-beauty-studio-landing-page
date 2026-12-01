@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { SectionHeaderComponent } from '../../../../shared/components/section-header/section-header';
-import { WHATSAPP_URL } from '../../../../core/constants/contact.constants';
+import { WHATSAPP_URL_AGENDAR } from '../../../../core/constants/contact.constants';
 
 interface Pergunta {
   readonly pergunta: string;
@@ -49,7 +49,7 @@ const PERGUNTAS: readonly Pergunta[] = [
 })
 export class PerguntasFrequentesComponent {
   readonly perguntas = PERGUNTAS;
-  readonly whatsappUrl = WHATSAPP_URL;
+  readonly whatsappUrl = WHATSAPP_URL_AGENDAR;
   readonly abertaIndice = signal<number | null>(null);
 
   alternar(indice: number): void {

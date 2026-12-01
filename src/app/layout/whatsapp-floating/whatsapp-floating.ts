@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { WHATSAPP_URL } from '../../core/constants/contact.constants';
+import { WHATSAPP_URL_AGENDAR } from '../../core/constants/contact.constants';
 
 @Component({
   selector: 'app-whatsapp-floating',
@@ -30,5 +30,5 @@ import { WHATSAPP_URL } from '../../core/constants/contact.constants';
   styleUrl: './whatsapp-floating.scss',
 })
 export class WhatsappFloatingComponent {
-  readonly whatsappUrl = WHATSAPP_URL;
+  readonly whatsappUrl = WHATSAPP_URL_AGENDAR;
 }
