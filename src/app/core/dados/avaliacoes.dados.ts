@@ -3,7 +3,7 @@ import { Review } from '../../features/home/models/review.model';
 // Resumo exibido no perfil do Google — atualize aqui quando o número mudar
 // (usado no badge do Hero e no resumo da seção de Avaliações)
 export const GOOGLE_NOTA = '5,0';
-export const GOOGLE_TOTAL_AVALIACOES = 29;
+export const GOOGLE_TOTAL_AVALIACOES = 36;
 
 // Avaliações reais do Google (transcritas do perfil), da mais recente para a mais antiga.
 // Adicione novas entradas no TOPO do array conforme chegam.

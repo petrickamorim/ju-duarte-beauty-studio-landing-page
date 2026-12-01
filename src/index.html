@@ -52,13 +52,8 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
     <meta name="theme-color" content="#2d1d1a" />
 
-    <!-- Behold Instagram Feed -->
-    <script>
-      (() => {
-        const d=document,s=d.createElement("script");s.type="module";
-        s.src="https://w.behold.so/widget.js";d.head.append(s);
-      })();
-    </script>
+    <!-- Foto do topo: baixada já no início, sem esperar o Angular montar a página -->
+    <link rel="preload" as="image" href="/imagens/hero/hero.jpeg" fetchpriority="high" />
 
     <!-- Preconnect para fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -101,7 +96,7 @@
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "5.0",
-          "reviewCount": "47"
+          "reviewCount": "36"
         }
       }
     </script>

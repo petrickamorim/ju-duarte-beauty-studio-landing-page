@@ -9,6 +9,8 @@
   }
 
   &__widget {
+    // Reserva espaço para o feed carregar sem empurrar o rodapé (evita salto de layout)
+    min-height: 360px;
     margin-bottom: t.$spacing-lg;
 
     @media (min-width: t.$bp-tablet) {
