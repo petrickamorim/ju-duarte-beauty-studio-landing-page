@@ -49,8 +49,14 @@ jobs:
           # Os slugs vêm dos dados do site, então um serviço novo entra automaticamente.
           SITE=https://juduartebeautystudio.com
           mkdir -p servicos
-          for slug in $(grep -oP "slug: '\K[^']+" "$GITHUB_WORKSPACE/src/app/features/servicos/dados/servicos-detalhe.dados.ts"); do
-            sed -e "s#<link rel=\"canonical\" href=\"$SITE/\">#<link rel=\"canonical\" href=\"$SITE/servicos/$slug\">#" \
+          DADOS="$GITHUB_WORKSPACE/src/app/features/servicos/dados/servicos-detalhe.dados.ts"
+          for slug in $(grep -oP "slug: '\K[^']+" "$DADOS"); do
+            # tituloPagina do serviço (primeira ocorrência depois do slug)
+            titulo=$(awk -v s="slug: '$slug'" 'index($0,s){f=1} f && /tituloPagina:/{match($0,/\x27[^\x27]*\x27/); print substr($0,RSTART+1,RLENGTH-2); exit}' "$DADOS")
+            [ -n "$titulo" ] || { echo "::error::tituloPagina não encontrado para $slug"; exit 1; }
+            titulo_esc=$(printf '%s' "$titulo" | sed -e 's/&/\\\&amp;/g' -e 's/#/\\#/g')
+            sed -e "s#<title>[^<]*</title>#<title>$titulo_esc</title>#" \
+                -e "s#<link rel=\"canonical\" href=\"$SITE/\">#<link rel=\"canonical\" href=\"$SITE/servicos/$slug\">#" \
                 -e "s#<meta property=\"og:url\" content=\"$SITE/\">#<meta property=\"og:url\" content=\"$SITE/servicos/$slug\">#" \
                 index.html > "servicos/$slug.html"
             grep -q "href=\"$SITE/servicos/$slug\"" "servicos/$slug.html" \
