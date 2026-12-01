@@ -59,15 +59,15 @@ export const SERVICOS_DETALHE: readonly ServicoDetalhe[] = [
     icone: 'noiva',
     tagline: 'O maior dia da sua vida merece um cuidado único e exclusivo',
     descricao:
-      'Atendimento completo e personalizado para noivas e debutantes. A gente planeja cada detalhe com você, faz o teste antes e cuida de tudo com muito carinho, seja no seu casamento ou na sua festa de 15 anos.',
+      'Atendimento completo e personalizado para noivas e debutantes. A gente planeja cada detalhe com você, oferece o teste antes, se você quiser, e cuida de tudo com muito carinho, seja no seu casamento ou na sua festa de 15 anos.',
     itens: [
       {
         titulo: 'Pacote Completo Make + Penteado',
         descricao: 'Produção completa com maquiagem e penteado alinhados ao seu estilo e tema.',
       },
       {
-        titulo: 'Teste Incluído',
-        descricao: 'Sessão prévia para definir o look ideal antes do grande dia.',
+        titulo: 'Teste Opcional',
+        descricao: 'Sessão prévia, se você quiser, para definir o look ideal antes do grande dia.',
       },
       {
         titulo: 'Atendimento Exclusivo',

@@ -17,10 +17,10 @@ export class ServicesComponent {
       name: 'Noivas & Debutantes',
       icon: 'noiva',
       description:
-        'Atendimento completo para casamentos e festas de 15 anos, com teste antes e muito cuidado no grande dia.',
+        'Atendimento completo para casamentos e festas de 15 anos, com teste opcional antes e muito cuidado no grande dia.',
       highlights: [
         'Pacote completo make + penteado',
-        'Teste de noiva ou debutante incluído',
+        'Teste de noiva ou debutante opcional',
         'Atendimento exclusivo e personalizado',
         'Visita ao local disponível',
       ],
