@@ -52,6 +52,17 @@
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
     <meta name="theme-color" content="#2d1d1a" />
 
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-72KCLQ13LG"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-72KCLQ13LG');
+    </script>
+
     <!-- Foto do topo: baixada já no início, sem esperar o Angular montar a página -->
     <link rel="preload" as="image" href="/imagens/hero/hero.jpeg" fetchpriority="high" />
 

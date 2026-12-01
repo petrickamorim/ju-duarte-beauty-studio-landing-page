@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { AnalyticsService } from './core/analytics/analytics.service';
 import { RouterOutlet } from '@angular/router';
 import { FooterComponent } from './layout/footer/footer';
 import { HeaderComponent } from './layout/header/header';
@@ -20,6 +21,10 @@ import { WhatsappFloatingComponent } from './layout/whatsapp-floating/whatsapp-f
   styleUrl: './app.scss',
 })
 export class App {
+  constructor() {
+    inject(AnalyticsService).iniciar();
+  }
+
   // O rodapé só aparece depois que a página da rota carrega: evita que ele surja no
   // topo e seja empurrado para baixo (salto de layout)
   protected readonly conteudoCarregado = signal(false);
