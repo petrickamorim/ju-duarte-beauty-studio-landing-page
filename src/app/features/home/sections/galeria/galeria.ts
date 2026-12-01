@@ -22,7 +22,37 @@ interface FotoGaleria {
 }
 
 const FOTOS: readonly FotoGaleria[] = [
-  // Unhas — 4 fotos
+  // Unhas — 7 fotos
+  // (unha04 vem primeiro: com 7 fotos uma coluna fica com 1 só e cresce para fechar o vão,
+  // então ela precisa ser uma foto naturalmente alta)
+  {
+    src: '/imagens/galeria/unhas/unha04.jpeg',
+    categoria: 'Unhas',
+    alt: 'Blindagem em gel com acabamento sofisticado',
+    largura: 400,
+    altura: 600,
+  },
+  {
+    src: '/imagens/galeria/unhas/unha05.jpeg',
+    categoria: 'Unhas',
+    alt: 'Unhas em gel com francesinha e acabamento cromado',
+    largura: 400,
+    altura: 533,
+  },
+  {
+    src: '/imagens/galeria/unhas/unha06.jpeg',
+    categoria: 'Unhas',
+    alt: 'Unhas em gel com decoração de estrelas prateadas e cristais',
+    largura: 400,
+    altura: 533,
+  },
+  {
+    src: '/imagens/galeria/unhas/unha07.jpeg',
+    categoria: 'Unhas',
+    alt: 'Unhas em gel com glitter e nail art 3D de gatinhos',
+    largura: 400,
+    altura: 524,
+  },
   {
     src: '/imagens/galeria/unhas/unha01.jpeg',
     categoria: 'Unhas',
@@ -44,15 +74,29 @@ const FOTOS: readonly FotoGaleria[] = [
     largura: 400,
     altura: 400,
   },
-  {
-    src: '/imagens/galeria/unhas/unha04.jpeg',
-    categoria: 'Unhas',
-    alt: 'Blindagem em gel com acabamento sofisticado',
-    largura: 400,
-    altura: 600,
-  },
 
-  // Maquiagem — 4 fotos
+  // Maquiagem — 7 fotos
+  {
+    src: '/imagens/galeria/maquiagem/maquiagem05.jpeg',
+    categoria: 'Maquiagem',
+    alt: 'Maquiagem profissional com pele iluminada e acabamento sofisticado',
+    largura: 400,
+    altura: 533,
+  },
+  {
+    src: '/imagens/galeria/maquiagem/maquiagem06.jpeg',
+    categoria: 'Maquiagem',
+    alt: 'Maquiagem social com olhos esfumados e pele natural iluminada',
+    largura: 400,
+    altura: 523,
+  },
+  {
+    src: '/imagens/galeria/maquiagem/maquiagem07.jpeg',
+    categoria: 'Maquiagem',
+    alt: 'Maquiagem natural elegante com pele impecável',
+    largura: 400,
+    altura: 711,
+  },
   {
     src: '/imagens/galeria/maquiagem/maquiagem01.jpeg',
     categoria: 'Maquiagem',

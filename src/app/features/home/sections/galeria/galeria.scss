@@ -62,7 +62,8 @@
   // Colunas explícitas montadas no TS (ver `colunas` em galeria.ts)
   &__grid {
     display: flex;
-    align-items: flex-start;
+    // Colunas com a mesma altura: a última foto de cada uma cresce e fecha o vão
+    align-items: stretch;
     gap: 8px;
 
     @media (min-width: t.$bp-tablet) {
@@ -84,6 +85,22 @@
 
   &__item {
     animation: galeriaEntrada 0.45s ease both;
+
+    &:last-child {
+      flex: 1 0 auto;
+      display: flex;
+
+      .galeria__figura {
+        flex: 1 1 auto;
+        display: flex;
+        min-width: 0;
+      }
+
+      .galeria__imagem {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+    }
   }
 
   &__figura {
