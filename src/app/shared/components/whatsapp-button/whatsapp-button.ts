@@ -1,5 +1,5 @@
 import { Component, input } from '@angular/core';
-import { WHATSAPP_URL } from '../../../core/constants/contact.constants';
+import { WHATSAPP_URL_AGENDAR } from '../../../core/constants/contact.constants';
 
 @Component({
   selector: 'app-whatsapp-button',
@@ -35,7 +35,7 @@ import { WHATSAPP_URL } from '../../../core/constants/contact.constants';
   styleUrl: './whatsapp-button.scss',
 })
 export class WhatsappButtonComponent {
-  readonly href = input<string>(WHATSAPP_URL);
+  readonly href = input<string>(WHATSAPP_URL_AGENDAR);
   readonly label = input<string>('Agendar Meu Horário');
   readonly fullWidth = input<boolean>(false);
   readonly ariaLabel = input<string>('Agendar horário pelo WhatsApp');
